@@ -6,7 +6,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-const LINE = "My Wi-Fi shows full bars and zero internet — a motivational poster with a router attached, and it only works when I stand in the one cursed corner of the flat.";
+const LINE = "My Wi-Fi shows full bars and zero internet — a motivational poster with a router attached, and it only works when I stand in the one cursed corner of the flat, on one leg.";
 const MAX_CHARS = 180;
 
 const text = LINE.trim();
